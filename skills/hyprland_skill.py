@@ -12,7 +12,7 @@ class HyprSkill(BaseSkill):
             # VENTANAS
             "cierra ventana", "cierra todo", "maximiza ventana",
             "mover a uno", "mover a dos", "mover a tres", "mover a cuatro", "mover a cinco",
-            "mover a seis", "mover a siete", "mover a ocho", "mover a nueve", "mover a diez",
+            "mover a seis", "mover a siete", "mover a ocho", "mover a nueve"
         )
         return any(k in texto for k in claves)
 
@@ -77,9 +77,6 @@ class HyprSkill(BaseSkill):
             subprocess.Popen(["hyprctl", "dispatch", "movetoworkspace", "8"]); return True
         if "mover a nueve" in texto:
             subprocess.Popen(["hyprctl", "dispatch", "movetoworkspace", "9"]); return True
-        if "mover a diez" in texto:
-            subprocess.Popen(["hyprctl", "dispatch", "movetoworkspace", "0"]); return True
-
         return False
 
 
